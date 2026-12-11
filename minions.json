@@ -15,6 +15,16 @@
     "image": "assets/skins/minions/93002.png"
   },
   {
+    "name": "Goblin Creep Skin [Goblin]",
+    "id": 93006,
+    "image": "assets/skins/minions/93006.png"
+  },
+  {
+    "name": "เจ้าแม่เดบาบา [Momo1]",
+    "id": 93005,
+    "image": "assets/skins/minions/93005.png"
+  },
+  {
     "name": "มินเนียนขนมซินนามอน [Soldier]",
     "id": 93003,
     "image": "assets/skins/minions/93003.png"
@@ -23,15 +33,5 @@
     "name": "ผ่าพิภพไททัน [Titan]",
     "id": 93004,
     "image": "assets/skins/minions/93004.png"
-  },
-  {
-    "name": "เจ้าแม่ DAN DA DAN [Momo1]",
-    "id": 93005,
-    "image": "assets/skins/minions/93005.png"
-  },
-  {
-    "name": "Goblin Creep Skin [Goblin]",
-    "id": 93006,
-    "image": "assets/skins/minions/93006.png"
   }
 ]

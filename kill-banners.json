@@ -7,472 +7,482 @@
     "image": "assets/skins/kill-banners/0.png"
   },
   {
-    "name": "[ Krixi ] Majo Hime",
-    "value": 10620,
-    "killID": 19,
-    "image": "assets/skins/kill-banners/10620.png",
-    "id": 19
-  },
-  {
-    "name": "[ Gildur ] Jiji",
-    "value": 10812,
-    "killID": 67,
-    "image": "assets/skins/kill-banners/10812.png",
-    "id": 67
-  },
-  {
-    "name": "[ Veera ] Witching Hour",
-    "value": 10914,
-    "killID": 22,
-    "image": "assets/skins/kill-banners/10914.png",
-    "id": 22
-  },
-  {
-    "name": "[ Veera ] My Melody's Love",
-    "value": 10916,
-    "killID": 55,
-    "image": "assets/skins/kill-banners/10916.png",
-    "id": 55
-  },
-  {
-    "name": "[ Violet ] Dimension Breaker",
-    "value": 11107,
-    "killID": 28,
-    "image": "assets/skins/kill-banners/11107.png",
-    "id": 28
-  },
-  {
-    "name": "[ Violet ] Nobara Kugisaki",
-    "value": 11120,
-    "killID": 33,
-    "image": "assets/skins/kill-banners/11120.png",
-    "id": 33
-  },
-  {
-    "name": "[ Yorn ] Conan Edogawa",
-    "value": 11215,
-    "killID": 35,
-    "image": "assets/skins/kill-banners/11215.png",
-    "id": 35
-  },
-  {
-    "name": "[ Butterfly ] The Sagacious",
-    "value": 11616,
-    "killID": 7,
-    "image": "assets/skins/kill-banners/11616.png",
-    "id": 7
-  },
-  {
-    "name": "[ Butterfly ] Dragoness Evosuit",
-    "value": 11620,
-    "killID": 32,
-    "image": "assets/skins/kill-banners/11620.png",
-    "id": 32
-  },
-  {
-    "name": "[ Alice ] Eternal Sailor Chibi Moon",
-    "value": 11812,
-    "killID": 5,
-    "image": "assets/skins/kill-banners/11812.png",
-    "id": 5
-  },
-  {
-    "name": "[ Marja ] Xi Fei",
-    "value": 12107,
-    "killID": 56,
-    "image": "assets/skins/kill-banners/12107.png",
-    "id": 56
-  },
-  {
-    "name": "[ Maloch ] UR Duel Master",
-    "value": 12312,
-    "killID": 63,
-    "image": "assets/skins/kill-banners/12312.png",
-    "id": 63
-  },
-  {
-    "name": "[ Maloch ] Abyssal Nightmare",
-    "value": 12313,
-    "killID": 65,
-    "image": "assets/skins/kill-banners/12313.png",
-    "id": 65
-  },
-  {
-    "name": "[ Zanis ] The Ever-Victorious",
-    "value": 12910,
-    "killID": 1,
-    "image": "assets/skins/kill-banners/12910.png",
-    "id": 1
-  },
-  {
-    "name": "[ Airi ] Dimension Breaker",
+    "name": "ป้ายสังหาร Airi มิติพิศวง",
     "value": 13015,
     "killID": 12,
     "image": "assets/skins/kill-banners/13015.png",
     "id": 12
   },
   {
-    "name": "[ Murad ] Echoing Blade",
-    "value": 13116,
-    "killID": 13,
-    "image": "assets/skins/kill-banners/13116.png",
-    "id": 13
+    "name": "ป้ายสังหาร Alicu Chibi Moon",
+    "value": 11812,
+    "killID": 5,
+    "image": "assets/skins/kill-banners/11812.png",
+    "id": 5
   },
   {
-    "name": "[ Murad ] Moon Crusher",
-    "value": 13118,
-    "killID": 21,
-    "image": "assets/skins/kill-banners/13118.png",
-    "id": 21
-  },
-  {
-    "name": "[ Murad ] Fortune Bringer: Blessed",
-    "value": 13119,
-    "killID": 57,
-    "image": "assets/skins/kill-banners/13119.png",
-    "id": 57
-  },
-  {
-    "name": "[ Hayate ] Shangrila: Origin",
-    "value": 13210,
-    "killID": 2,
-    "image": "assets/skins/kill-banners/13210.png",
-    "id": 2
-  },
-  {
-    "name": "[ Hayate ] Kid the Phantom Thief",
-    "value": 13213,
-    "killID": 36,
-    "image": "assets/skins/kill-banners/13213.png",
-    "id": 36
-  },
-  {
-    "name": "[ Hayate ] Dimension Breaker",
-    "value": 13215,
-    "killID": 64,
-    "image": "assets/skins/kill-banners/13215.png",
-    "id": 64
-  },
-  {
-    "name": "[ Valhein ] Dimension Breaker",
-    "value": 13314,
-    "killID": 27,
-    "image": "assets/skins/kill-banners/13314.png",
-    "id": 27
-  },
-  {
-    "name": "[ Ilumia ] Divine Decree",
-    "value": 13613,
-    "killID": 26,
-    "image": "assets/skins/kill-banners/13613.png",
-    "id": 26
-  },
-  {
-    "name": "[ Paine ] Megumi Fushiguro",
-    "value": 13706,
-    "killID": 34,
-    "image": "assets/skins/kill-banners/13706.png",
-    "id": 34
-  },
-  {
-    "name": "[ Lauriel ] Dimension Breaker",
-    "value": 14111,
-    "killID": 49,
-    "image": "assets/skins/kill-banners/14111.png",
-    "id": 49
-  },
-  {
-    "name": "[ Natalya ] Kuromi's Heart",
-    "value": 14214,
-    "killID": 54,
-    "image": "assets/skins/kill-banners/14214.png",
-    "id": 54
-  },
-  {
-    "name": "[ Nakroth ] Dimension Breaker",
-    "value": 15009,
-    "killID": 45,
-    "image": "assets/skins/kill-banners/15009.png",
-    "id": 45
-  },
-  {
-    "name": "[ Nakroth ] Killua",
-    "value": 15012,
-    "killID": 9,
-    "image": "assets/skins/kill-banners/15012.png",
-    "id": 9
-  },
-  {
-    "name": "[ Nakroth ] Unchained Spear",
-    "value": 15013,
-    "killID": 16,
-    "image": "assets/skins/kill-banners/15013.png",
-    "id": 16
-  },
-  {
-    "name": "[ Nakroth ] My Skin: Nakroth",
-    "value": 15014,
-    "killID": 18,
-    "image": "assets/skins/kill-banners/15014.png",
-    "id": 18
-  },
-  {
-    "name": "[ Nakroth ] Stellar Troupe",
-    "value": 15015,
-    "killID": 20,
-    "image": "assets/skins/kill-banners/15015.png",
-    "id": 20
-  },
-  {
-    "name": "[ Nakroth ] Levi",
-    "value": 15016,
-    "killID": 61,
-    "image": "assets/skins/kill-banners/15016.png",
-    "id": 61
-  },
-  {
-    "name": "[ Diao Chan ] Eternal Sailor Moon",
-    "value": 15212,
-    "killID": 4,
-    "image": "assets/skins/kill-banners/15212.png",
-    "id": 4
-  },
-  {
-    "name": "[ Diao Chan ] Elemental Divinity",
-    "value": 15217,
-    "killID": 58,
-    "image": "assets/skins/kill-banners/15217.png",
-    "id": 58
-  },
-  {
-    "name": "[ Kaine ] MVP : Enigma",
-    "value": 15306,
-    "killID": 37,
-    "image": "assets/skins/kill-banners/15306.png",
-    "id": 37
-  },
-  {
-    "name": "[ Yena ] Seraphic Virago",
-    "value": 15412,
-    "killID": 11,
-    "image": "assets/skins/kill-banners/15412.png",
-    "id": 11
-  },
-  {
-    "name": "[ Raz ] Gon",
-    "value": 15711,
-    "killID": 10,
-    "image": "assets/skins/kill-banners/15711.png",
-    "id": 10
-  },
-  {
-    "name": "[ Mortos ] Pompompurin's Oath",
-    "value": 16612,
-    "killID": 53,
-    "image": "assets/skins/kill-banners/16612.png",
-    "id": 53
-  },
-  {
-    "name": "[ WuKong ] Shangrila: Martial Lord",
-    "value": 16710,
-    "killID": 3,
-    "image": "assets/skins/kill-banners/16710.png",
-    "id": 3
-  },
-  {
-    "name": "[ Cresht ] Eren",
-    "value": 17108,
-    "killID": 62,
-    "image": "assets/skins/kill-banners/17108.png",
-    "id": 62
-  },
-  {
-    "name": "[ Stuart ] MVP : Sigma",
-    "value": 17408,
-    "killID": 42,
-    "image": "assets/skins/kill-banners/17408.png",
-    "id": 42
-  },
-  {
-    "name": "[ Grakk ] Rice Cooker",
-    "value": 17517,
-    "killID": 14,
-    "image": "assets/skins/kill-banners/17517.png",
-    "id": 14
-  },
-  {
-    "name": "[ Tulen ] Satoru Gojo",
-    "value": 19015,
-    "killID": 25,
-    "image": "assets/skins/kill-banners/19015.png",
-    "id": 25
-  },
-  {
-    "name": "[ Tulen ] Mystical Beast: Master",
-    "value": 19016,
-    "killID": 59,
-    "image": "assets/skins/kill-banners/19016.png",
-    "id": 59
-  },
-  {
-    "name": "[ Enzo ] Kurapika",
-    "value": 19508,
-    "killID": 8,
-    "image": "assets/skins/kill-banners/19508.png",
-    "id": 8
-  },
-  {
-    "name": "[ Elsu ] Dreamliner",
-    "value": 19614,
-    "killID": 46,
-    "image": "assets/skins/kill-banners/19614.png",
-    "id": 46
-  },
-  {
-    "name": "[ Eland'orr ] Tuxedo Mask",
-    "value": 19906,
-    "killID": 6,
-    "image": "assets/skins/kill-banners/19906.png",
-    "id": 6
-  },
-  {
-    "name": "[ Eland'orr ] Dreamliner",
-    "value": 19908,
-    "killID": 47,
-    "image": "assets/skins/kill-banners/19908.png",
-    "id": 47
-  },
-  {
-    "name": "[ Tel'Annas ] Dimension Breaker",
-    "value": 50108,
-    "killID": 38,
-    "image": "assets/skins/kill-banners/50108.png",
-    "id": 38
-  },
-  {
-    "name": "[ Tel'Annas ] Inceptive Chords",
-    "value": 50119,
-    "killID": 31,
-    "image": "assets/skins/kill-banners/50119.png",
-    "id": 31
-  },
-  {
-    "name": "[ Liliana ] Witching Hour",
-    "value": 51015,
-    "killID": 23,
-    "image": "assets/skins/kill-banners/51015.png",
-    "id": 23
-  },
-  {
-    "name": "[ Veres ] Glazed World Ruler",
-    "value": 52011,
-    "killID": 15,
-    "image": "assets/skins/kill-banners/52011.png",
-    "id": 15
-  },
-  {
-    "name": "[ Capheny ] Auto Archon: Capheny",
-    "value": 52414,
-    "killID": 29,
-    "image": "assets/skins/kill-banners/52414.png",
-    "id": 29
-  },
-  {
-    "name": "[ Capheny ] Bugcat Assemble",
-    "value": 52415,
-    "killID": 43,
-    "image": "assets/skins/kill-banners/52415.png",
-    "id": 43
-  },
-  {
-    "name": "[ Capheny ] ECHO‧Aurelia",
-    "value": 52417,
-    "killID": 68,
-    "image": "assets/skins/kill-banners/52417.png",
-    "id": 68
-  },
-  {
-    "name": "[ Qi ] Milim Nava",
-    "value": 52809,
-    "killID": 51,
-    "image": "assets/skins/kill-banners/52809.png",
-    "id": 51
-  },
-  {
-    "name": "[ Aoi ] Mikasa",
-    "value": 53612,
-    "killID": 60,
-    "image": "assets/skins/kill-banners/53612.png",
-    "id": 60
-  },
-  {
-    "name": "[ Allain ] Auto Archon: Allain",
+    "name": "ป้ายสังหาร Allain เทพสิงโตศักดิ์สิทธิ์",
     "value": 53708,
     "killID": 30,
     "image": "assets/skins/kill-banners/53708.png",
     "id": 30
   },
   {
-    "name": "[ Iggy ] Rimuru Tempest",
-    "value": 53806,
-    "killID": 50,
-    "image": "assets/skins/kill-banners/53806.png",
-    "id": 50
+    "name": "ป้ายสังหาร Aoi Mikasa Ackerman",
+    "value": 53612,
+    "killID": 60,
+    "image": "assets/skins/kill-banners/53612.png",
+    "id": 60
   },
   {
-    "name": "[ Tachi ] Benimaru",
-    "value": 54211,
-    "killID": 71,
-    "image": "assets/skins/kill-banners/54211.png",
-    "id": 71
+    "name": "ป้ายสังหาร Arthur คำปฏิญาณของ Pompompurin",
+    "value": 16612,
+    "killID": 53,
+    "image": "assets/skins/kill-banners/16612.png",
+    "id": 53
   },
   {
-    "name": "[ Aya ] Weather Plushie",
-    "value": 54307,
-    "killID": 17,
-    "image": "assets/skins/kill-banners/54307.png",
-    "id": 17
-  },
-  {
-    "name": "[ Aya ] Cinnamoroll's Dream",
+    "name": "ป้ายสังหาร Aya Cinnamoroll Dream",
     "value": 54309,
     "killID": 52,
     "image": "assets/skins/kill-banners/54309.png",
     "id": 52
   },
   {
-    "name": "[ Yue ] Lord of Abyss",
-    "value": 54507,
-    "killID": 48,
-    "image": "assets/skins/kill-banners/54507.png",
-    "id": 48
+    "name": "ป้ายสังหาร Aya เจ้าหญิงสายรุ้ง",
+    "value": 54307,
+    "killID": 17,
+    "image": "assets/skins/kill-banners/54307.png",
+    "id": 17
   },
   {
-    "name": "[ Bijan ] Toki Ōji",
+    "name": "ป้ายสังหาร Bijan นักเดินทางแห่งกาลเวลา",
     "value": 54805,
     "killID": 44,
     "image": "assets/skins/kill-banners/54805.png",
     "id": 44
   },
   {
-    "name": "[ Biron ] Yuji Itadori",
+    "name": "ป้ายสังหาร Billlow x Okarun",
+    "value": 59903,
+    "killID": 66,
+    "image": "assets/skins/kill-banners/59903.png",
+    "id": 66
+  },
+  {
+    "name": "ป้ายสังหาร Biron Yuji Itadori",
     "value": 59702,
     "killID": 24,
     "image": "assets/skins/kill-banners/59702.png",
     "id": 24
   },
   {
-    "name": "[ Bolt Baron ] Veldora Tempest",
+    "name": "ป้ายสังหาร Bolt Baron Veldora Tempest",
     "value": 59804,
     "killID": 70,
     "image": "assets/skins/kill-banners/59804.png",
     "id": 70
   },
   {
-    "name": "[ Billow ] Okarun",
-    "value": 59903,
-    "killID": 66,
-    "image": "assets/skins/kill-banners/59903.png",
-    "id": 66
+    "name": "ป้ายสังหาร Butterfly นักบุญกำเนิดแรก",
+    "value": 11616,
+    "killID": 7,
+    "image": "assets/skins/kill-banners/11616.png",
+    "id": 7
+  },
+  {
+    "name": "ป้ายสังหาร Butterfly รุ่งอรุณวันสิ้นโลก",
+    "value": 11620,
+    "killID": 32,
+    "image": "assets/skins/kill-banners/11620.png",
+    "id": 32
+  },
+  {
+    "name": "ป้ายสังหาร Cap จ้าวแห่งตำหนักคานหยวน",
+    "value": 52414,
+    "killID": 29,
+    "image": "assets/skins/kill-banners/52414.png",
+    "id": 29
+  },
+  {
+    "name": "ป้ายสังหาร Capheny Bugcat Assemble",
+    "value": 52415,
+    "killID": 43,
+    "image": "assets/skins/kill-banners/52415.png",
+    "id": 43
+  },
+  {
+    "name": "ป้ายสังหาร Capheny ECHO‧Aurelia",
+    "value": 52417,
+    "killID": 68,
+    "image": "assets/skins/kill-banners/52417.png",
+    "id": 68
+  },
+  {
+    "name": "ป้ายสังหาร Cresht Titan",
+    "value": 17108,
+    "killID": 62,
+    "image": "assets/skins/kill-banners/17108.png",
+    "id": 62
+  },
+  {
+    "name": "ป้ายสังหาร Điêu Thuyền Eternal Sailor Moon",
+    "value": 15212,
+    "killID": 4,
+    "image": "assets/skins/kill-banners/15212.png",
+    "id": 4
+  },
+  {
+    "name": "ป้ายสังหาร Điêu Thuyền สุริยันจันทราศักดิ์สิทธิ์",
+    "value": 15217,
+    "killID": 58,
+    "image": "assets/skins/kill-banners/15217.png",
+    "id": 58
+  },
+  {
+    "name": "ป้ายสังหาร Elandorr Tuxedo",
+    "value": 19906,
+    "killID": 6,
+    "image": "assets/skins/kill-banners/19906.png",
+    "id": 6
+  },
+  {
+    "name": "ป้ายสังหาร Elandorr รถไฟแห่งความฝัน",
+    "value": 19908,
+    "killID": 47,
+    "image": "assets/skins/kill-banners/19908.png",
+    "id": 47
+  },
+  {
+    "name": "ป้ายสังหาร Elsu รถไฟแห่งความฝัน",
+    "value": 19614,
+    "killID": 46,
+    "image": "assets/skins/kill-banners/19614.png",
+    "id": 46
+  },
+  {
+    "name": "ป้ายสังหาร Enzo Kurapika",
+    "value": 19508,
+    "killID": 8,
+    "image": "assets/skins/kill-banners/19508.png",
+    "id": 8
+  },
+  {
+    "name": "ป้ายสังหาร Gildur x Jiji",
+    "value": 10812,
+    "killID": 67,
+    "image": "assets/skins/kill-banners/10812.png",
+    "id": 67
+  },
+  {
+    "name": "ป้ายสังหาร Grakk เทพแห่งการกิน",
+    "value": 17517,
+    "killID": 14,
+    "image": "assets/skins/kill-banners/17517.png",
+    "id": 14
+  },
+  {
+    "name": "ป้ายสังหาร Hayate Kaito Kid",
+    "value": 13213,
+    "killID": 36,
+    "image": "assets/skins/kill-banners/13213.png",
+    "id": 36
+  },
+  {
+    "name": "ป้ายสังหาร Hayate จักรพรรดิศักดิ์สิทธิ์ Tu Di",
+    "value": 13210,
+    "killID": 2,
+    "image": "assets/skins/kill-banners/13210.png",
+    "id": 2
+  },
+  {
+    "name": "ป้ายสังหาร Hayate ผู้พิทักษ์แห่งมิติ",
+    "value": 13215,
+    "killID": 64,
+    "image": "assets/skins/kill-banners/13215.png",
+    "id": 64
+  },
+  {
+    "name": "ป้ายสังหาร Iggy Rimuru Tempest",
+    "value": 53806,
+    "killID": 50,
+    "image": "assets/skins/kill-banners/53806.png",
+    "id": 50
+  },
+  {
+    "name": "ป้ายสังหาร Ilumia ราชินีมังกรหยินหยาง",
+    "value": 13613,
+    "killID": 26,
+    "image": "assets/skins/kill-banners/13613.png",
+    "id": 26
+  },
+  {
+    "name": "ป้ายสังหาร Kaine นักล่าผดุงความยุติธรรม",
+    "value": 15306,
+    "killID": 37,
+    "image": "assets/skins/kill-banners/15306.png",
+    "id": 37
+  },
+  {
+    "name": "ป้ายสังหาร Krixi นักเดินทางแห่งกาลเวลา",
+    "value": 10620,
+    "killID": 19,
+    "image": "assets/skins/kill-banners/10620.png",
+    "id": 19
+  },
+  {
+    "name": "ป้ายสังหาร Lauriel มิติผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 14111,
+    "killID": 49,
+    "image": "assets/skins/kill-banners/14111.png",
+    "id": 49
+  },
+  {
+    "name": "ป้ายสังหาร Lili จอมเวทสูงสุด",
+    "value": 51015,
+    "killID": 23,
+    "image": "assets/skins/kill-banners/51015.png",
+    "id": 23
+  },
+  {
+    "name": "ป้ายสังหาร Maloch Abyssal Nightmare",
+    "value": 12313,
+    "killID": 65,
+    "image": "assets/skins/kill-banners/12313.png",
+    "id": 65
+  },
+  {
+    "name": "ป้ายสังหาร Maloch Card-Snatching Fighter",
+    "value": 12312,
+    "killID": 63,
+    "image": "assets/skins/kill-banners/12312.png",
+    "id": 63
+  },
+  {
+    "name": "ป้ายสังหาร Marja ไฮไฟ",
+    "value": 12107,
+    "killID": 56,
+    "image": "assets/skins/kill-banners/12107.png",
+    "id": 56
+  },
+  {
+    "name": "ป้ายสังหาร Murad เซียนจั๊กจั่น",
+    "value": 13118,
+    "killID": 21,
+    "image": "assets/skins/kill-banners/13118.png",
+    "id": 21
+  },
+  {
+    "name": "ป้ายสังหาร Murad เทพอาวุธศักดิ์สิทธิ์",
+    "value": 13116,
+    "killID": 13,
+    "image": "assets/skins/kill-banners/13116.png",
+    "id": 13
+  },
+  {
+    "name": "ป้ายสังหาร Nak Killua",
+    "value": 15012,
+    "killID": 9,
+    "image": "assets/skins/kill-banners/15012.png",
+    "id": 9
+  },
+  {
+    "name": "ป้ายสังหาร Nak Producer สายฟ้า",
+    "value": 15014,
+    "killID": 18,
+    "image": "assets/skins/kill-banners/15014.png",
+    "id": 18
+  },
+  {
+    "name": "ป้ายสังหาร Nak ภูตหอกอสูร",
+    "value": 15013,
+    "killID": 16,
+    "image": "assets/skins/kill-banners/15013.png",
+    "id": 16
+  },
+  {
+    "name": "ป้ายสังหาร Nak มิติผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 15009,
+    "killID": 45,
+    "image": "assets/skins/kill-banners/15009.png",
+    "id": 45
+  },
+  {
+    "name": "ป้ายสังหาร Nak หอกศึกหน้าขาว",
+    "value": 15015,
+    "killID": 20,
+    "image": "assets/skins/kill-banners/15015.png",
+    "id": 20
+  },
+  {
+    "name": "ป้ายสังหาร Nakroth LEVI",
+    "value": 15016,
+    "killID": 61,
+    "image": "assets/skins/kill-banners/15016.png",
+    "id": 61
+  },
+  {
+    "name": "ป้ายสังหาร Nata หัวใจของ Kuromi",
+    "value": 14214,
+    "killID": 54,
+    "image": "assets/skins/kill-banners/14214.png",
+    "id": 54
+  },
+  {
+    "name": "ป้ายสังหาร Ngộ เทพนักรบปีใหม่",
+    "value": 16710,
+    "killID": 3,
+    "image": "assets/skins/kill-banners/16710.png",
+    "id": 3
+  },
+  {
+    "name": "ป้ายสังหาร Paine Megumi",
+    "value": 13706,
+    "killID": 34,
+    "image": "assets/skins/kill-banners/13706.png",
+    "id": 34
+  },
+  {
+    "name": "ป้ายสังหาร Qi Milim Nava",
+    "value": 52809,
+    "killID": 51,
+    "image": "assets/skins/kill-banners/52809.png",
+    "id": 51
+  },
+  {
+    "name": "ป้ายสังหาร Raz Gon",
+    "value": 15711,
+    "killID": 10,
+    "image": "assets/skins/kill-banners/15711.png",
+    "id": 10
+  },
+  {
+    "name": "ป้ายสังหาร Rouie - นักเดินทางแห่งกาลเวลา",
+    "id": 39,
+    "killID": 39
+  },
+  {
+    "name": "ป้ายสังหาร Stuart จอมวายร้ายสุดโหด",
+    "value": 17408,
+    "killID": 42,
+    "image": "assets/skins/kill-banners/17408.png",
+    "id": 42
+  },
+  {
+    "name": "ป้ายสังหาร Tachi Benimaru",
+    "value": 54211,
+    "killID": 71,
+    "image": "assets/skins/kill-banners/54211.png",
+    "id": 71
+  },
+  {
+    "name": "ป้ายสังหาร Tel'Annas บทเพลงศักดิ์สิทธิ์แสงสิงโต",
+    "value": 50119,
+    "killID": 31,
+    "image": "assets/skins/kill-banners/50119.png",
+    "id": 31
+  },
+  {
+    "name": "ป้ายสังหาร Tel'Annas มิติผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 50108,
+    "killID": 38,
+    "image": "assets/skins/kill-banners/50108.png",
+    "id": 38
+  },
+  {
+    "name": "ป้ายสังหาร Thần ปืนใหญ่ดอกไม้ไฟ",
+    "value": 13119,
+    "killID": 57,
+    "image": "assets/skins/kill-banners/13119.png",
+    "id": 57
+  },
+  {
+    "name": "ป้ายสังหาร Triệu Vân เทพเจ้าแห่งโชคลาภ",
+    "value": 12910,
+    "killID": 1,
+    "image": "assets/skins/kill-banners/12910.png",
+    "id": 1
+  },
+  {
+    "name": "ป้ายสังหาร Tulen Gojo",
+    "value": 19015,
+    "killID": 25,
+    "image": "assets/skins/kill-banners/19015.png",
+    "id": 25
+  },
+  {
+    "name": "ป้ายสังหาร Tulen พลังควบคุมสัตว์อสูร",
+    "value": 19016,
+    "killID": 59,
+    "image": "assets/skins/kill-banners/19016.png",
+    "id": 59
+  },
+  {
+    "name": "ป้ายสังหาร Val ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 13314,
+    "killID": 27,
+    "image": "assets/skins/kill-banners/13314.png",
+    "id": 27
+  },
+  {
+    "name": "ป้ายสังหาร Valhein - เทพผู้พิทักษ์ต่างมิติ",
+    "id": 40,
+    "killID": 40
+  },
+  {
+    "name": "ป้ายสังหาร Veera ความรักของ My Melody",
+    "value": 10916,
+    "killID": 55,
+    "image": "assets/skins/kill-banners/10916.png",
+    "id": 55
+  },
+  {
+    "name": "ป้ายสังหาร Veera แม่มดแห่งจิตรกรรม",
+    "value": 10914,
+    "killID": 22,
+    "image": "assets/skins/kill-banners/10914.png",
+    "id": 22
+  },
+  {
+    "name": "ป้ายสังหาร Veres มารดามังกรแก้วหลิวหลี",
+    "value": 52011,
+    "killID": 15,
+    "image": "assets/skins/kill-banners/52011.png",
+    "id": 15
+  },
+  {
+    "name": "ป้ายสังหาร Violet Nobara",
+    "value": 11120,
+    "killID": 33,
+    "image": "assets/skins/kill-banners/11120.png",
+    "id": 33
+  },
+  {
+    "name": "ป้ายสังหาร Violet มิติพิศวง",
+    "value": 11107,
+    "killID": 28,
+    "image": "assets/skins/kill-banners/11107.png",
+    "id": 28
+  },
+  {
+    "name": "ป้ายสังหาร Yena เทพเก้าสวรรค์",
+    "value": 15412,
+    "killID": 11,
+    "image": "assets/skins/kill-banners/15412.png",
+    "id": 11
+  },
+  {
+    "name": "ป้ายสังหาร Yorn Edogawa Conan",
+    "value": 11215,
+    "killID": 35,
+    "image": "assets/skins/kill-banners/11215.png",
+    "id": 35
+  },
+  {
+    "name": "ป้ายสังหาร Yue จันทราทองทมิฬ",
+    "value": 54507,
+    "killID": 48,
+    "image": "assets/skins/kill-banners/54507.png",
+    "id": 48
   }
 ]

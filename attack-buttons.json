@@ -7,639 +7,639 @@
     "image": "assets/skins/attack-buttons/0.png"
   },
   {
-    "name": "[ Krixi ] Sakura Dream",
-    "value": 10618,
-    "PersonalButtonID": 69,
-    "image": "assets/skins/attack-buttons/10618.png",
-    "id": 69
-  },
-  {
-    "name": "[ Krixi ] Majo Hime",
-    "value": 10620,
-    "PersonalButtonID": 19,
-    "image": "assets/skins/attack-buttons/10620.png",
-    "id": 19
-  },
-  {
-    "name": "[ Krixi ] Mystical Beast: Amber Fox",
-    "value": 10622,
-    "PersonalButtonID": 94,
-    "image": "assets/skins/attack-buttons/10622.png",
-    "id": 94
-  },
-  {
-    "name": "[ Zephys ] [DNT]",
-    "value": 10713,
-    "PersonalButtonID": 57,
-    "id": 57
-  },
-  {
-    "name": "[ Zephys ] Xenocore",
-    "value": 10714,
-    "PersonalButtonID": 36,
-    "image": "assets/skins/attack-buttons/10714.png",
-    "id": 36
-  },
-  {
-    "name": "[ Gildur ] Jiji",
-    "value": 10812,
-    "PersonalButtonID": 81,
-    "image": "assets/skins/attack-buttons/10812.png",
-    "id": 81
-  },
-  {
-    "name": "[ Veera ] Auto Archon: Veera",
-    "value": 10915,
-    "PersonalButtonID": 30,
-    "image": "assets/skins/attack-buttons/10915.png",
-    "id": 30
-  },
-  {
-    "name": "[ Veera ] My Melody's Love",
-    "value": 10916,
-    "PersonalButtonID": 61,
-    "image": "assets/skins/attack-buttons/10916.png",
-    "id": 61
-  },
-  {
-    "name": "[ Veera ] Momo",
-    "value": 10917,
-    "PersonalButtonID": 82,
-    "image": "assets/skins/attack-buttons/10917.png",
-    "id": 82
-  },
-  {
-    "name": "[ Violet ] Dimension Breaker",
-    "value": 11107,
-    "PersonalButtonID": 26,
-    "image": "assets/skins/attack-buttons/11107.png",
-    "id": 26
-  },
-  {
-    "name": "[ Violet ] Realm Guardian",
-    "value": 11115,
-    "PersonalButtonID": 4,
-    "image": "assets/skins/attack-buttons/11115.png",
-    "id": 4
-  },
-  {
-    "name": "[ Violet ] Nobara Kugisaki",
-    "value": 11120,
-    "PersonalButtonID": 34,
-    "image": "assets/skins/attack-buttons/11120.png",
-    "id": 34
-  },
-  {
-    "name": "[ Violet ] ECHO‧Apricot",
-    "value": 11122,
-    "PersonalButtonID": 89,
-    "image": "assets/skins/attack-buttons/11122.png",
-    "id": 89
-  },
-  {
-    "name": "[ Yorn ] Conan Edogawa",
-    "value": 11215,
-    "PersonalButtonID": 45,
-    "image": "assets/skins/attack-buttons/11215.png",
-    "id": 45
-  },
-  {
-    "name": "[ Butterfly ] Sunken Fable",
-    "value": 11614,
-    "PersonalButtonID": 6,
-    "image": "assets/skins/attack-buttons/11614.png",
-    "id": 6
-  },
-  {
-    "name": "[ Butterfly ] The Sagacious",
-    "value": 11616,
-    "PersonalButtonID": 7,
-    "image": "assets/skins/attack-buttons/11616.png",
-    "id": 7
-  },
-  {
-    "name": "[ Butterfly ] Dragoness Evosuit",
-    "value": 11620,
-    "PersonalButtonID": 33,
-    "image": "assets/skins/attack-buttons/11620.png",
-    "id": 33
-  },
-  {
-    "name": "[ Alice ] Eternal Sailor Chibi Moon",
-    "value": 11812,
-    "PersonalButtonID": 5,
-    "image": "assets/skins/attack-buttons/11812.png",
-    "id": 5
-  },
-  {
-    "name": "[ Marja ] Xi Fei",
-    "value": 12107,
-    "PersonalButtonID": 62,
-    "image": "assets/skins/attack-buttons/12107.png",
-    "id": 62
-  },
-  {
-    "name": "[ Maloch ] Abyssal Nightmare",
-    "value": 12313,
-    "PersonalButtonID": 85,
-    "image": "assets/skins/attack-buttons/12313.png",
-    "id": 85
-  },
-  {
-    "name": "[ Zanis ] All Ablaze",
-    "value": 12913,
-    "PersonalButtonID": 43,
-    "image": "assets/skins/attack-buttons/12913.png",
-    "id": 43
-  },
-  {
-    "name": "[ Airi ] Dimension Breaker",
+    "name": "ปุ่มโจมตี Airi ผู้พิทักษ์ศักดิ์สิทธิ์",
     "value": 13015,
     "PersonalButtonID": 12,
     "image": "assets/skins/attack-buttons/13015.png",
     "id": 12
   },
   {
-    "name": "[ Murad ] Echoing Blade",
-    "value": 13116,
-    "PersonalButtonID": 11,
-    "image": "assets/skins/attack-buttons/13116.png",
-    "id": 11
+    "name": "ปุ่มโจมตี Alice Chibi Moon",
+    "value": 11812,
+    "PersonalButtonID": 5,
+    "image": "assets/skins/attack-buttons/11812.png",
+    "id": 5
   },
   {
-    "name": "[ Murad ] Moon Crusher",
-    "value": 13118,
-    "PersonalButtonID": 20,
-    "image": "assets/skins/attack-buttons/13118.png",
-    "id": 20
-  },
-  {
-    "name": "[ Hayate ] Kid the Phantom Thief",
-    "value": 13213,
-    "PersonalButtonID": 46,
-    "image": "assets/skins/attack-buttons/13213.png",
-    "id": 46
-  },
-  {
-    "name": "[ Hayate ] Dimension Breaker",
-    "value": 13215,
-    "PersonalButtonID": 76,
-    "image": "assets/skins/attack-buttons/13215.png",
-    "id": 76
-  },
-  {
-    "name": "[ Valhein ] Dimension Breaker",
-    "value": 13314,
-    "PersonalButtonID": 25,
-    "image": "assets/skins/attack-buttons/13314.png",
-    "id": 25
-  },
-  {
-    "name": "[ Valhein ] Elemental Sentinels: Dunor",
-    "value": 13316,
-    "PersonalButtonID": 68,
-    "image": "assets/skins/attack-buttons/13316.png",
-    "id": 68
-  },
-  {
-    "name": "[ Ilumia ] Divine Decree",
-    "value": 13613,
-    "PersonalButtonID": 24,
-    "image": "assets/skins/attack-buttons/13613.png",
-    "id": 24
-  },
-  {
-    "name": "[ Ilumia ] Shuna",
-    "value": 13615,
-    "PersonalButtonID": 88,
-    "image": "assets/skins/attack-buttons/13615.png",
-    "id": 88
-  },
-  {
-    "name": "[ Paine ] Megumi Fushiguro",
-    "value": 13706,
-    "PersonalButtonID": 35,
-    "image": "assets/skins/attack-buttons/13706.png",
-    "id": 35
-  },
-  {
-    "name": "[ Paine ] Mystical Beast: Serpent",
-    "value": 13707,
-    "PersonalButtonID": 74,
-    "image": "assets/skins/attack-buttons/13707.png",
-    "id": 74
-  },
-  {
-    "name": "[ Lauriel ] Dimension Breaker",
-    "value": 14111,
-    "PersonalButtonID": 1,
-    "image": "assets/skins/attack-buttons/14111.png",
-    "id": 1
-  },
-  {
-    "name": "[ Lauriel ] Elemental Sentinels: Chora",
-    "value": 14120,
-    "PersonalButtonID": 65,
-    "image": "assets/skins/attack-buttons/14120.png",
-    "id": 65
-  },
-  {
-    "name": "[ Natalya ] Kuromi's Heart",
-    "value": 14214,
-    "PersonalButtonID": 59,
-    "image": "assets/skins/attack-buttons/14214.png",
-    "id": 59
-  },
-  {
-    "name": "[ Natalya ] LSR Arcana Seal",
-    "value": 14215,
-    "PersonalButtonID": 77,
-    "image": "assets/skins/attack-buttons/14215.png",
-    "id": 77
-  },
-  {
-    "name": "[ Nakroth ] Dimension Breaker",
-    "value": 15009,
-    "PersonalButtonID": 52,
-    "image": "assets/skins/attack-buttons/15009.png",
-    "id": 52
-  },
-  {
-    "name": "[ Nakroth ] Killua",
-    "value": 15012,
-    "PersonalButtonID": 10,
-    "image": "assets/skins/attack-buttons/15012.png",
-    "id": 10
-  },
-  {
-    "name": "[ Nakroth ] Unchained Spear",
-    "value": 15013,
-    "PersonalButtonID": 15,
-    "image": "assets/skins/attack-buttons/15013.png",
-    "id": 15
-  },
-  {
-    "name": "[ Nakroth ] Stellar Troupe",
-    "value": 15015,
-    "PersonalButtonID": 17,
-    "image": "assets/skins/attack-buttons/15015.png",
-    "id": 17
-  },
-  {
-    "name": "[ Nakroth ] Levi",
-    "value": 15016,
-    "PersonalButtonID": 72,
-    "image": "assets/skins/attack-buttons/15016.png",
-    "id": 72
-  },
-  {
-    "name": "[ Nakroth ] Riding the Waves",
-    "value": 15018,
-    "PersonalButtonID": 95,
-    "image": "assets/skins/attack-buttons/15018.png",
-    "id": 95
-  },
-  {
-    "name": "[ Diao Chan ] Eternal Sailor Moon",
-    "value": 15212,
-    "PersonalButtonID": 2,
-    "image": "assets/skins/attack-buttons/15212.png",
-    "id": 2
-  },
-  {
-    "name": "[ Diao Chan ] Elemental Divinity",
-    "value": 15217,
-    "PersonalButtonID": 64,
-    "image": "assets/skins/attack-buttons/15217.png",
-    "id": 64
-  },
-  {
-    "name": "[ Yena ] Seraphic Virago",
-    "value": 15412,
-    "PersonalButtonID": 13,
-    "image": "assets/skins/attack-buttons/15412.png",
-    "id": 13
-  },
-  {
-    "name": "[ Yena ] Auto Archon: Yena",
-    "value": 15413,
-    "PersonalButtonID": 31,
-    "image": "assets/skins/attack-buttons/15413.png",
-    "id": 31
-  },
-  {
-    "name": "[ Raz ] Gon",
-    "value": 15711,
-    "PersonalButtonID": 8,
-    "image": "assets/skins/attack-buttons/15711.png",
-    "id": 8
-  },
-  {
-    "name": "[ Dolia ] Enchanted Chapter",
-    "value": 15903,
-    "PersonalButtonID": 47,
-    "image": "assets/skins/attack-buttons/15903.png",
-    "id": 47
-  },
-  {
-    "name": "[ Dolia ] Elemental Sentinels: Echoa",
-    "value": 15905,
-    "PersonalButtonID": 67,
-    "image": "assets/skins/attack-buttons/15905.png",
-    "id": 67
-  },
-  {
-    "name": "[ Mortos ] Pompompurin's Oath",
-    "value": 16612,
-    "PersonalButtonID": 58,
-    "image": "assets/skins/attack-buttons/16612.png",
-    "id": 58
-  },
-  {
-    "name": "[ Cresht ] Eren",
-    "value": 17108,
-    "PersonalButtonID": 71,
-    "image": "assets/skins/attack-buttons/17108.png",
-    "id": 71
-  },
-  {
-    "name": "[ Stuart ] MVP : Sigma",
-    "value": 17408,
-    "PersonalButtonID": 42,
-    "image": "assets/skins/attack-buttons/17408.png",
-    "id": 42
-  },
-  {
-    "name": "[ Tulen ] Satoru Gojo",
-    "value": 19015,
-    "PersonalButtonID": 23,
-    "image": "assets/skins/attack-buttons/19015.png",
-    "id": 23
-  },
-  {
-    "name": "[ Tulen ] Mystical Beast: Master",
-    "value": 19016,
-    "PersonalButtonID": 75,
-    "image": "assets/skins/attack-buttons/19016.png",
-    "id": 75
-  },
-  {
-    "name": "[ Rouie ] Toki Hime",
-    "value": 19109,
-    "PersonalButtonID": 40,
-    "image": "assets/skins/attack-buttons/19109.png",
-    "id": 40
-  },
-  {
-    "name": "[ Rouie ] Forever Mine",
-    "value": 19111,
-    "PersonalButtonID": 84,
-    "image": "assets/skins/attack-buttons/19111.png",
-    "id": 84
-  },
-  {
-    "name": "[ Enzo ] Kurapika",
-    "value": 19508,
-    "PersonalButtonID": 9,
-    "image": "assets/skins/attack-buttons/19508.png",
-    "id": 9
-  },
-  {
-    "name": "[ Eland'orr ] Tuxedo Mask",
-    "value": 19906,
-    "PersonalButtonID": 3,
-    "image": "assets/skins/attack-buttons/19906.png",
-    "id": 3
-  },
-  {
-    "name": "[ Eland'orr ] Dreamliner",
-    "value": 19908,
-    "PersonalButtonID": 53,
-    "image": "assets/skins/attack-buttons/19908.png",
-    "id": 53
-  },
-  {
-    "name": "[ Tel'Annas ] Dimension Breaker",
-    "value": 50108,
-    "PersonalButtonID": 44,
-    "image": "assets/skins/attack-buttons/50108.png",
-    "id": 44
-  },
-  {
-    "name": "[ Tel'Annas ] Inceptive Chords",
-    "value": 50119,
-    "PersonalButtonID": 32,
-    "image": "assets/skins/attack-buttons/50119.png",
-    "id": 32
-  },
-  {
-    "name": "[ Tel'Annas ] Xenocore",
-    "value": 50120,
-    "PersonalButtonID": 38,
-    "image": "assets/skins/attack-buttons/50120.png",
-    "id": 38
-  },
-  {
-    "name": "[ Omen ] Elemental Sentinels: Firelord",
-    "value": 50613,
-    "PersonalButtonID": 63,
-    "image": "assets/skins/attack-buttons/50613.png",
-    "id": 63
-  },
-  {
-    "name": "[ Liliana ] Witching Hour",
-    "value": 51015,
-    "PersonalButtonID": 21,
-    "image": "assets/skins/attack-buttons/51015.png",
-    "id": 21
-  },
-  {
-    "name": "[ Veres ] Glazed World Ruler",
-    "value": 52011,
-    "PersonalButtonID": 14,
-    "image": "assets/skins/attack-buttons/52011.png",
-    "id": 14
-  },
-  {
-    "name": "[ Veres ] ECHO‧Amethyst",
-    "value": 52016,
-    "PersonalButtonID": 90,
-    "image": "assets/skins/attack-buttons/52016.png",
-    "id": 90
-  },
-  {
-    "name": "[ Florentino ] Xenocore",
-    "value": 52113,
-    "PersonalButtonID": 37,
-    "image": "assets/skins/attack-buttons/52113.png",
-    "id": 37
-  },
-  {
-    "name": "[ Capheny ] Auto Archon: Capheny",
-    "value": 52414,
-    "PersonalButtonID": 27,
-    "image": "assets/skins/attack-buttons/52414.png",
-    "id": 27
-  },
-  {
-    "name": "[ Capheny ] Bugcat Assemble",
-    "value": 52415,
-    "PersonalButtonID": 49,
-    "image": "assets/skins/attack-buttons/52415.png",
-    "id": 49
-  },
-  {
-    "name": "[ Capheny ] ECHO‧Aurelia",
-    "value": 52417,
-    "PersonalButtonID": 92,
-    "image": "assets/skins/attack-buttons/52417.png",
-    "id": 92
-  },
-  {
-    "name": "[ Qi ] Milim Nava",
-    "value": 52809,
-    "PersonalButtonID": 55,
-    "image": "assets/skins/attack-buttons/52809.png",
-    "id": 55
-  },
-  {
-    "name": "[ Qi ] Annie",
-    "value": 52810,
-    "PersonalButtonID": 73,
-    "image": "assets/skins/attack-buttons/52810.png",
-    "id": 73
-  },
-  {
-    "name": "[ Volkath ] Preying Umbra",
-    "value": 52908,
-    "PersonalButtonID": 50,
-    "image": "assets/skins/attack-buttons/52908.png",
-    "id": 50
-  },
-  {
-    "name": "[ Aoi ] Mikasa",
+    "name": "ปุ่มโจมตี Aoi Mikasa Titan",
     "value": 53612,
     "PersonalButtonID": 70,
     "image": "assets/skins/attack-buttons/53612.png",
     "id": 70
   },
   {
-    "name": "[ Iggy ] Rimuru Tempest",
-    "value": 53806,
-    "PersonalButtonID": 54,
-    "image": "assets/skins/attack-buttons/53806.png",
-    "id": 54
+    "name": "ปุ่มโจมตี Arthur คำปฏิญาณของ Pompompurin",
+    "value": 16612,
+    "PersonalButtonID": 58,
+    "image": "assets/skins/attack-buttons/16612.png",
+    "id": 58
   },
   {
-    "name": "[ Tachi ] Benimaru",
-    "value": 54211,
-    "PersonalButtonID": 87,
-    "image": "assets/skins/attack-buttons/54211.png",
-    "id": 87
-  },
-  {
-    "name": "[ Aya ] Weather Plushie",
-    "value": 54307,
-    "PersonalButtonID": 16,
-    "image": "assets/skins/attack-buttons/54307.png",
-    "id": 16
-  },
-  {
-    "name": "[ Aya ] Cinnamoroll's Dream",
+    "name": "ปุ่มโจมตี Aya Cinnamoroll Dream",
     "value": 54309,
     "PersonalButtonID": 60,
     "image": "assets/skins/attack-buttons/54309.png",
     "id": 60
   },
   {
-    "name": "[ Yue ] Lord of Abyss",
-    "value": 54507,
-    "PersonalButtonID": 48,
-    "image": "assets/skins/attack-buttons/54507.png",
-    "id": 48
+    "name": "ปุ่มโจมตี Aya เจ้าหญิงสายรุ้ง",
+    "value": 54307,
+    "PersonalButtonID": 16,
+    "image": "assets/skins/attack-buttons/54307.png",
+    "id": 16
   },
   {
-    "name": "[ Yue ] ECHO‧Aquamarine",
-    "value": 54508,
-    "PersonalButtonID": 91,
-    "image": "assets/skins/attack-buttons/54508.png",
-    "id": 91
-  },
-  {
-    "name": "[ Bijan ] Toki Ōji",
+    "name": "ปุ่มโจมตี Bijan นักเดินทางแห่งกาลเวลา",
     "value": 54805,
     "PersonalButtonID": 39,
     "image": "assets/skins/attack-buttons/54805.png",
     "id": 39
   },
   {
-    "name": "[ Bijan ] Forever Yours",
+    "name": "ปุ่มโจมตี Bijan สัญญาแห่งรัก ",
     "value": 54807,
     "PersonalButtonID": 83,
     "image": "assets/skins/attack-buttons/54807.png",
     "id": 83
   },
   {
-    "name": "[ Edras ] Mystical Beast: Blazing Frost",
-    "value": 59501,
-    "PersonalButtonID": 93,
-    "image": "assets/skins/attack-buttons/59501.png",
-    "id": 93
+    "name": "ปุ่มโจมตี Billlow x Okarun",
+    "value": 59903,
+    "PersonalButtonID": 80,
+    "image": "assets/skins/attack-buttons/59903.png",
+    "id": 80
   },
   {
-    "name": "[ Goverra ] Swampseer",
-    "value": 59602,
-    "PersonalButtonID": 78,
-    "image": "assets/skins/attack-buttons/59602.png",
-    "id": 78
-  },
-  {
-    "name": "[ Biron ] Yuji Itadori",
-    "value": 59702,
-    "PersonalButtonID": 22,
-    "image": "assets/skins/attack-buttons/59702.png",
-    "id": 22
-  },
-  {
-    "name": "[ Biron ] Deathmerc",
-    "value": 59703,
-    "PersonalButtonID": 79,
-    "image": "assets/skins/attack-buttons/59703.png",
-    "id": 79
-  },
-  {
-    "name": "[ Bolt Baron ] Auto Archon: Bolt Baron",
-    "value": 59802,
-    "PersonalButtonID": 29,
-    "image": "assets/skins/attack-buttons/59802.png",
-    "id": 29
-  },
-  {
-    "name": "[ Bolt Baron ] Veldora Tempest",
-    "value": 59804,
-    "PersonalButtonID": 86,
-    "image": "assets/skins/attack-buttons/59804.png",
-    "id": 86
-  },
-  {
-    "name": "[ Billow ] Auto Archon: Billow",
-    "value": 59901,
-    "PersonalButtonID": 28,
-    "image": "assets/skins/attack-buttons/59901.png",
-    "id": 28
-  },
-  {
-    "name": "[ Billow ] T-Rex Fire Up",
+    "name": "ปุ่มโจมตี Billow T-Rex ผู้ไม่แพ้",
     "value": 59902,
     "PersonalButtonID": 56,
     "image": "assets/skins/attack-buttons/59902.png",
     "id": 56
   },
   {
-    "name": "[ Billow ] Okarun",
-    "value": 59903,
-    "PersonalButtonID": 80,
-    "image": "assets/skins/attack-buttons/59903.png",
-    "id": 80
+    "name": "ปุ่มโจมตี Billow เทวทูตสวรรค์ - ฝ่าภัยพิบัติ",
+    "value": 59901,
+    "PersonalButtonID": 28,
+    "image": "assets/skins/attack-buttons/59901.png",
+    "id": 28
+  },
+  {
+    "name": "ปุ่มโจมตี Biron Deathmerc",
+    "value": 59703,
+    "PersonalButtonID": 79,
+    "image": "assets/skins/attack-buttons/59703.png",
+    "id": 79
+  },
+  {
+    "name": "ปุ่มโจมตี Biron Yuji Itadori",
+    "value": 59702,
+    "PersonalButtonID": 22,
+    "image": "assets/skins/attack-buttons/59702.png",
+    "id": 22
+  },
+  {
+    "name": "ปุ่มโจมตี Bolt Baron Veldora Tempest",
+    "value": 59804,
+    "PersonalButtonID": 86,
+    "image": "assets/skins/attack-buttons/59804.png",
+    "id": 86
+  },
+  {
+    "name": "ปุ่มโจมตี Bolt Baron วังสวรรค์ - ผู้กำหนดชะตา",
+    "value": 59802,
+    "PersonalButtonID": 29,
+    "image": "assets/skins/attack-buttons/59802.png",
+    "id": 29
+  },
+  {
+    "name": "ปุ่มโจมตี Butterfly นักบุญกำเนิดแรก",
+    "value": 11616,
+    "PersonalButtonID": 7,
+    "image": "assets/skins/attack-buttons/11616.png",
+    "id": 7
+  },
+  {
+    "name": "ปุ่มโจมตี Butterfly รุ่งอรุณวันสิ้นโลก",
+    "value": 11620,
+    "PersonalButtonID": 33,
+    "image": "assets/skins/attack-buttons/11620.png",
+    "id": 33
+  },
+  {
+    "name": "ปุ่มโจมตี Butterfly เทพธิดาปลาทอง",
+    "value": 11614,
+    "PersonalButtonID": 6,
+    "image": "assets/skins/attack-buttons/11614.png",
+    "id": 6
+  },
+  {
+    "name": "ปุ่มโจมตี Capheny Bugcat Assemble",
+    "value": 52415,
+    "PersonalButtonID": 49,
+    "image": "assets/skins/attack-buttons/52415.png",
+    "id": 49
+  },
+  {
+    "name": "ปุ่มโจมตี Capheny ECHO Aurelia",
+    "value": 52417,
+    "PersonalButtonID": 92,
+    "image": "assets/skins/attack-buttons/52417.png",
+    "id": 92
+  },
+  {
+    "name": "ปุ่มโจมตี Capheny จ้าวแห่งตำหนักคานหยวน",
+    "value": 52414,
+    "PersonalButtonID": 27,
+    "image": "assets/skins/attack-buttons/52414.png",
+    "id": 27
+  },
+  {
+    "name": "ปุ่มโจมตี Cresht Eren Titan",
+    "value": 17108,
+    "PersonalButtonID": 71,
+    "image": "assets/skins/attack-buttons/17108.png",
+    "id": 71
+  },
+  {
+    "name": "ปุ่มโจมตี Diao Chan - Eternal Sailor Moon",
+    "value": 15212,
+    "PersonalButtonID": 2,
+    "image": "assets/skins/attack-buttons/15212.png",
+    "id": 2
+  },
+  {
+    "name": "ปุ่มโจมตี Diao Chan Elemental Divinity",
+    "value": 15217,
+    "PersonalButtonID": 64,
+    "image": "assets/skins/attack-buttons/15217.png",
+    "id": 64
+  },
+  {
+    "name": "ปุ่มโจมตี Dolia ม้าศึกสวรรค์",
+    "value": 15905,
+    "PersonalButtonID": 67,
+    "image": "assets/skins/attack-buttons/15905.png",
+    "id": 67
+  },
+  {
+    "name": "ปุ่มโจมตี Dolia ไดอารี่แห่งความรัก",
+    "value": 15903,
+    "PersonalButtonID": 47,
+    "image": "assets/skins/attack-buttons/15903.png",
+    "id": 47
+  },
+  {
+    "name": "ปุ่มโจมตี Edras Mystical Beast Blazing Frost",
+    "value": 59501,
+    "PersonalButtonID": 93,
+    "image": "assets/skins/attack-buttons/59501.png",
+    "id": 93
+  },
+  {
+    "name": "ปุ่มโจมตี Elandorr Tuxedo Mask",
+    "value": 19906,
+    "PersonalButtonID": 3,
+    "image": "assets/skins/attack-buttons/19906.png",
+    "id": 3
+  },
+  {
+    "name": "ปุ่มโจมตี Elandorr รถไฟแห่งความฝัน",
+    "value": 19908,
+    "PersonalButtonID": 53,
+    "image": "assets/skins/attack-buttons/19908.png",
+    "id": 53
+  },
+  {
+    "name": "ปุ่มโจมตี Enzo Kurapika",
+    "value": 19508,
+    "PersonalButtonID": 9,
+    "image": "assets/skins/attack-buttons/19508.png",
+    "id": 9
+  },
+  {
+    "name": "ปุ่มโจมตี Florentino ยุคอำพัน",
+    "value": 52113,
+    "PersonalButtonID": 37,
+    "image": "assets/skins/attack-buttons/52113.png",
+    "id": 37
+  },
+  {
+    "name": "ปุ่มโจมตี Gildur x Jiji",
+    "value": 10812,
+    "PersonalButtonID": 81,
+    "image": "assets/skins/attack-buttons/10812.png",
+    "id": 81
+  },
+  {
+    "name": "ปุ่มโจมตี Goverra Swampseer",
+    "value": 59602,
+    "PersonalButtonID": 78,
+    "image": "assets/skins/attack-buttons/59602.png",
+    "id": 78
+  },
+  {
+    "name": "ปุ่มโจมตี Hayate Kaito Kid",
+    "value": 13213,
+    "PersonalButtonID": 46,
+    "image": "assets/skins/attack-buttons/13213.png",
+    "id": 46
+  },
+  {
+    "name": "ปุ่มโจมตี Hayate ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 13215,
+    "PersonalButtonID": 76,
+    "image": "assets/skins/attack-buttons/13215.png",
+    "id": 76
+  },
+  {
+    "name": "ปุ่มโจมตี Iggy Rimuru Tempest",
+    "value": 53806,
+    "PersonalButtonID": 54,
+    "image": "assets/skins/attack-buttons/53806.png",
+    "id": 54
+  },
+  {
+    "name": "ปุ่มโจมตี Ilumia Shuna",
+    "value": 13615,
+    "PersonalButtonID": 88,
+    "image": "assets/skins/attack-buttons/13615.png",
+    "id": 88
+  },
+  {
+    "name": "ปุ่มโจมตี Ilumia ราชินีมังกรหยินหยาง",
+    "value": 13613,
+    "PersonalButtonID": 24,
+    "image": "assets/skins/attack-buttons/13613.png",
+    "id": 24
+  },
+  {
+    "name": "ปุ่มโจมตี Krixi Kimono",
+    "value": 10618,
+    "PersonalButtonID": 69,
+    "image": "assets/skins/attack-buttons/10618.png",
+    "id": 69
+  },
+  {
+    "name": "ปุ่มโจมตี Krixi Mystical Beast Amber Fox",
+    "value": 10622,
+    "PersonalButtonID": 94,
+    "image": "assets/skins/attack-buttons/10622.png",
+    "id": 94
+  },
+  {
+    "name": "ปุ่มโจมตี Krixi นักเดินทางแห่งกาลเวลา",
+    "value": 10620,
+    "PersonalButtonID": 19,
+    "image": "assets/skins/attack-buttons/10620.png",
+    "id": 19
+  },
+  {
+    "name": "ปุ่มโจมตี Lauriel ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 14111,
+    "PersonalButtonID": 1,
+    "image": "assets/skins/attack-buttons/14111.png",
+    "id": 1
+  },
+  {
+    "name": "ปุ่มโจมตี Lauriel อาชาศักดิ์สิทธิ์เก้าชาติ",
+    "value": 14120,
+    "PersonalButtonID": 65,
+    "image": "assets/skins/attack-buttons/14120.png",
+    "id": 65
+  },
+  {
+    "name": "ปุ่มโจมตี Liliana จอมเวทสูงสุด",
+    "value": 51015,
+    "PersonalButtonID": 21,
+    "image": "assets/skins/attack-buttons/51015.png",
+    "id": 21
+  },
+  {
+    "name": "ปุ่มโจมตี Maloch จอมทัพเนตรมาร",
+    "value": 12313,
+    "PersonalButtonID": 85,
+    "image": "assets/skins/attack-buttons/12313.png",
+    "id": 85
+  },
+  {
+    "name": "ปุ่มโจมตี Marja Hi Phi",
+    "value": 12107,
+    "PersonalButtonID": 62,
+    "image": "assets/skins/attack-buttons/12107.png",
+    "id": 62
+  },
+  {
+    "name": "ปุ่มโจมตี Murad เซียนจั๊กจั่น",
+    "value": 13118,
+    "PersonalButtonID": 20,
+    "image": "assets/skins/attack-buttons/13118.png",
+    "id": 20
+  },
+  {
+    "name": "ปุ่มโจมตี Murad เทพอาวุธไร้เทียมทาน",
+    "value": 13116,
+    "PersonalButtonID": 11,
+    "image": "assets/skins/attack-buttons/13116.png",
+    "id": 11
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth Killua",
+    "value": 15012,
+    "PersonalButtonID": 10,
+    "image": "assets/skins/attack-buttons/15012.png",
+    "id": 10
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth Levi Titan",
+    "value": 15016,
+    "PersonalButtonID": 72,
+    "image": "assets/skins/attack-buttons/15016.png",
+    "id": 72
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth Riding the Waves",
+    "value": 15018,
+    "PersonalButtonID": 95,
+    "image": "assets/skins/attack-buttons/15018.png",
+    "id": 95
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth จักรพรรดิล่าอสูรหอกปีศาจ",
+    "value": 15013,
+    "PersonalButtonID": 15,
+    "image": "assets/skins/attack-buttons/15013.png",
+    "id": 15
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 15009,
+    "PersonalButtonID": 52,
+    "image": "assets/skins/attack-buttons/15009.png",
+    "id": 52
+  },
+  {
+    "name": "ปุ่มโจมตี Nakroth หอกศึกหน้าขาว",
+    "value": 15015,
+    "PersonalButtonID": 17,
+    "image": "assets/skins/attack-buttons/15015.png",
+    "id": 17
+  },
+  {
+    "name": "ปุ่มโจมตี Natalya Hymn of Blood Sacrifice",
+    "value": 14215,
+    "PersonalButtonID": 77,
+    "image": "assets/skins/attack-buttons/14215.png",
+    "id": 77
+  },
+  {
+    "name": "ปุ่มโจมตี Natalya หัวใจของ Kuromi",
+    "value": 14214,
+    "PersonalButtonID": 59,
+    "image": "assets/skins/attack-buttons/14214.png",
+    "id": 59
+  },
+  {
+    "name": "ปุ่มโจมตี Omen เพลิงสวรรค์",
+    "value": 50613,
+    "PersonalButtonID": 63,
+    "image": "assets/skins/attack-buttons/50613.png",
+    "id": 63
+  },
+  {
+    "name": "ปุ่มโจมตี Paine Megumi Fushiguro",
+    "value": 13706,
+    "PersonalButtonID": 35,
+    "image": "assets/skins/attack-buttons/13706.png",
+    "id": 35
+  },
+  {
+    "name": "ปุ่มโจมตี Paine TheDivineWillowo",
+    "value": 13707,
+    "PersonalButtonID": 74,
+    "image": "assets/skins/attack-buttons/13707.png",
+    "id": 74
+  },
+  {
+    "name": "ปุ่มโจมตี Qi Annie Titan",
+    "value": 52810,
+    "PersonalButtonID": 73,
+    "image": "assets/skins/attack-buttons/52810.png",
+    "id": 73
+  },
+  {
+    "name": "ปุ่มโจมตี Qi Milim Nava",
+    "value": 52809,
+    "PersonalButtonID": 55,
+    "image": "assets/skins/attack-buttons/52809.png",
+    "id": 55
+  },
+  {
+    "name": "ปุ่มโจมตี Raz Gon",
+    "value": 15711,
+    "PersonalButtonID": 8,
+    "image": "assets/skins/attack-buttons/15711.png",
+    "id": 8
+  },
+  {
+    "name": "ปุ่มโจมตี Rouie นักเดินทางแห่งกาลเวลา",
+    "value": 19109,
+    "PersonalButtonID": 40,
+    "image": "assets/skins/attack-buttons/19109.png",
+    "id": 40
+  },
+  {
+    "name": "ปุ่มโจมตี Rouie สัญญาแห่งรัก",
+    "value": 19111,
+    "PersonalButtonID": 84,
+    "image": "assets/skins/attack-buttons/19111.png",
+    "id": 84
+  },
+  {
+    "name": "ปุ่มโจมตี Stuart จอมวายร้ายสุดโหด",
+    "value": 17408,
+    "PersonalButtonID": 42,
+    "image": "assets/skins/attack-buttons/17408.png",
+    "id": 42
+  },
+  {
+    "name": "ปุ่มโจมตี Tachi Benimaru",
+    "value": 54211,
+    "PersonalButtonID": 87,
+    "image": "assets/skins/attack-buttons/54211.png",
+    "id": 87
+  },
+  {
+    "name": "ปุ่มโจมตี Tel'Annas บทเพลงศักดิ์สิทธิ์",
+    "value": 50119,
+    "PersonalButtonID": 32,
+    "image": "assets/skins/attack-buttons/50119.png",
+    "id": 32
+  },
+  {
+    "name": "ปุ่มโจมตี Tel'Annas ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 50108,
+    "PersonalButtonID": 44,
+    "image": "assets/skins/attack-buttons/50108.png",
+    "id": 44
+  },
+  {
+    "name": "ปุ่มโจมตี Tel'Annas ยุคอำพัน",
+    "value": 50120,
+    "PersonalButtonID": 38,
+    "image": "assets/skins/attack-buttons/50120.png",
+    "id": 38
+  },
+  {
+    "name": "ปุ่มโจมตี Triệu Vân เทพนักรบไร้เทียมทาน",
+    "value": 12913,
+    "PersonalButtonID": 43,
+    "image": "assets/skins/attack-buttons/12913.png",
+    "id": 43
+  },
+  {
+    "name": "ปุ่มโจมตี Tulen Gojo",
+    "value": 19015,
+    "PersonalButtonID": 23,
+    "image": "assets/skins/attack-buttons/19015.png",
+    "id": 23
+  },
+  {
+    "name": "ปุ่มโจมตี Tulen พลังควบคุมสัตว์อสูร",
+    "value": 19016,
+    "PersonalButtonID": 75,
+    "image": "assets/skins/attack-buttons/19016.png",
+    "id": 75
+  },
+  {
+    "name": "ปุ่มโจมตี Valhein ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 13314,
+    "PersonalButtonID": 25,
+    "image": "assets/skins/attack-buttons/13314.png",
+    "id": 25
+  },
+  {
+    "name": "ปุ่มโจมตี Valhein อาชาท่องหมื่นลี้",
+    "value": 13316,
+    "PersonalButtonID": 68,
+    "image": "assets/skins/attack-buttons/13316.png",
+    "id": 68
+  },
+  {
+    "name": "ปุ่มโจมตี Veera My Melody's Love",
+    "value": 10916,
+    "PersonalButtonID": 61,
+    "image": "assets/skins/attack-buttons/10916.png",
+    "id": 61
+  },
+  {
+    "name": "ปุ่มโจมตี Veera เจ็ดสังหารกำเนิดสูงสุด",
+    "value": 10915,
+    "PersonalButtonID": 30,
+    "image": "assets/skins/attack-buttons/10915.png",
+    "id": 30
+  },
+  {
+    "name": "ปุ่มโจมตี Veres ECHO Amethyst",
+    "value": 52016,
+    "PersonalButtonID": 90,
+    "image": "assets/skins/attack-buttons/52016.png",
+    "id": 90
+  },
+  {
+    "name": "ปุ่มโจมตี Veres มารดามังกรหลิวหลี",
+    "value": 52011,
+    "PersonalButtonID": 14,
+    "image": "assets/skins/attack-buttons/52011.png",
+    "id": 14
+  },
+  {
+    "name": "ปุ่มโจมตี Verra x momo",
+    "value": 10917,
+    "PersonalButtonID": 82,
+    "image": "assets/skins/attack-buttons/10917.png",
+    "id": 82
+  },
+  {
+    "name": "ปุ่มโจมตี Violet ECHO Apricot",
+    "value": 11122,
+    "PersonalButtonID": 89,
+    "image": "assets/skins/attack-buttons/11122.png",
+    "id": 89
+  },
+  {
+    "name": "ปุ่มโจมตี Violet Nobara Kugisaki",
+    "value": 11120,
+    "PersonalButtonID": 34,
+    "image": "assets/skins/attack-buttons/11120.png",
+    "id": 34
+  },
+  {
+    "name": "ปุ่มโจมตี Violet ผู้พิทักษ์ศักดิ์สิทธิ์",
+    "value": 11107,
+    "PersonalButtonID": 26,
+    "image": "assets/skins/attack-buttons/11107.png",
+    "id": 26
+  },
+  {
+    "name": "ปุ่มโจมตี Violet พี่สาวมังกรเทพ",
+    "value": 11115,
+    "PersonalButtonID": 4,
+    "image": "assets/skins/attack-buttons/11115.png",
+    "id": 4
+  },
+  {
+    "name": "ปุ่มโจมตี Volkath มารดาบเงา",
+    "value": 52908,
+    "PersonalButtonID": 50,
+    "image": "assets/skins/attack-buttons/52908.png",
+    "id": 50
+  },
+  {
+    "name": "ปุ่มโจมตี Yena เทพกวางปราบอสูร",
+    "value": 15413,
+    "PersonalButtonID": 31,
+    "image": "assets/skins/attack-buttons/15413.png",
+    "id": 31
+  },
+  {
+    "name": "ปุ่มโจมตี Yena เทพเก้าสวรรค์",
+    "value": 15412,
+    "PersonalButtonID": 13,
+    "image": "assets/skins/attack-buttons/15412.png",
+    "id": 13
+  },
+  {
+    "name": "ปุ่มโจมตี Yorn Conan Edogawa",
+    "value": 11215,
+    "PersonalButtonID": 45,
+    "image": "assets/skins/attack-buttons/11215.png",
+    "id": 45
+  },
+  {
+    "name": "ปุ่มโจมตี Yue ECHO Aquamarine",
+    "value": 54508,
+    "PersonalButtonID": 91,
+    "image": "assets/skins/attack-buttons/54508.png",
+    "id": 91
+  },
+  {
+    "name": "ปุ่มโจมตี Yue เทพมารบรรพกาล",
+    "value": 54507,
+    "PersonalButtonID": 48,
+    "image": "assets/skins/attack-buttons/54507.png",
+    "id": 48
+  },
+  {
+    "name": "ปุ่มโจมตี Zephys [DNT]",
+    "value": 10713,
+    "PersonalButtonID": 57,
+    "id": 57
+  },
+  {
+    "name": "ปุ่มโจมตี Zephys ยุคอำพัน",
+    "value": 10714,
+    "PersonalButtonID": 36,
+    "image": "assets/skins/attack-buttons/10714.png",
+    "id": 36
   }
 ]
