@@ -1,0 +1,37 @@
+[
+  {
+    "name": "ค่าเริ่มต้น [Default]",
+    "id": 93000,
+    "image": "assets/skins/minions/93000.png"
+  },
+  {
+    "name": "หน่วยสอดแนม [Detective]",
+    "id": 93001,
+    "image": "assets/skins/minions/93001.png"
+  },
+  {
+    "name": "ทหารก็อบลิน [Goblin]",
+    "id": 93002,
+    "image": "assets/skins/minions/93002.png"
+  },
+  {
+    "name": "มินเนียนขนมซินนามอน [Soldier]",
+    "id": 93003,
+    "image": "assets/skins/minions/93003.png"
+  },
+  {
+    "name": "ผ่าพิภพไททัน [Titan]",
+    "id": 93004,
+    "image": "assets/skins/minions/93004.png"
+  },
+  {
+    "name": "เจ้าแม่ DAN DA DAN [Momo1]",
+    "id": 93005,
+    "image": "assets/skins/minions/93005.png"
+  },
+  {
+    "name": "Goblin Creep Skin [Goblin]",
+    "id": 93006,
+    "image": "assets/skins/minions/93006.png"
+  }
+]
